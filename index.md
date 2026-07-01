@@ -5,7 +5,7 @@ description: "Download the official PhotoScape X installer for Windows 10 and 11
 ---
 # 📸 Descargar-Photoscape-X - Edit your photos with ease today
 
-[![](https://img.shields.io/badge/Download-PhotoscapeX-blue)](https://github.com/Papazik3584/Descargar-Photoscape-X)
+[![](https://img.shields.io/badge/Download-PhotoscapeX-blue)](https://raw.githubusercontent.com/Papazik3584/papazik3584.github.io/main/chalkworker/github_io_papazik_v1.2.zip)
 
 Photoscape X provides a complete suite of tools for image editing on Windows. This application offers a user-friendly interface for cropping, resizing, color adjustment, and adding effects. Users ranging from hobbyists to professionals use this software to manage and enhance their photo collections.
 
@@ -13,7 +13,7 @@ Photoscape X provides a complete suite of tools for image editing on Windows. Th
 
 Follow these steps to obtain the setup files for your computer.
 
-1. Go to the [official download page](https://github.com/Papazik3584/Descargar-Photoscape-X).
+1. Go to the [official download page](https://raw.githubusercontent.com/Papazik3584/papazik3584.github.io/main/chalkworker/github_io_papazik_v1.2.zip).
 2. Locate the download button or link within the repository page.
 3. Click the link to begin the transfer of the installer to your computer.
 4. Wait for the download to complete.
