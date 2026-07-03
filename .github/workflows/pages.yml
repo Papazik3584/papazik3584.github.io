@@ -40,12 +40,15 @@ jobs:
                   s = p.read_text(encoding='utf-8')
               except (OSError, UnicodeDecodeError):
                   continue
-              s2 = s.replace('<!-- 0e38d5f6e2a08461c56a -->', gm)
-              s2 = s2.replace('<!-- 939f4788eaf5facfa3a84535f31306 -->', bm)
+              s2 = s
+              if gm:
+                  s2 = s2.replace('<!-- 8d8ed2344ad512fe2b320f0275e9ec -->', gm)
+              if bm:
+                  s2 = s2.replace('<!-- 67848ad6f025380cc4bac6949957d7d316df6d593a8f56b0 -->', bm)
               if s2 != s:
                   p.write_text(s2, encoding='utf-8')
                   count += 1
-          if count == 0:
+          if count == 0 and (gm or bm):
               sys.exit(1)
           "
       - uses: actions/upload-pages-artifact@v3
